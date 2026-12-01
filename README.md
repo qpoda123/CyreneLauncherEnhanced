@@ -1,6 +1,6 @@
 # Cyrene Launcher Offline
 
-Play Minecraft: Java Edition on your PS4. Cyrene Launcher offline fork lets you play Minecraft without Microsoft login, install Minecraft versions, create separate game instances, and browse mods and modpacks from Modrinth.
+This fork has no Microsoft sign-in and supports offline accounts only. Create local player profiles, download supported game versions, manage separate instances, and browse mods and modpacks from Modrinth.
 
 **[Original Cyrene Launcher with Microsoft login](https://github.com/CyreneLauncher/CyreneLauncher)**
 
@@ -11,7 +11,7 @@ Play Minecraft: Java Edition on your PS4. Cyrene Launcher offline fork lets you 
 - Free console storage for the launcher, games, runtimes, mods, and worlds. Large modpacks need more space.
 - A controller for launcher navigation. A keyboard and mouse are useful for Minecraft; controller gameplay depends on the game's controller mod and setup.
 
-The package includes the launcher's Java runtime and graphics libraries. You do not need to compile anything or install Java manually. Minecraft itself is downloaded after you sign in.
+The package includes the launcher's Java runtime and graphics libraries. You do not need to compile anything or install Java manually. This fork has no Microsoft login; create or select a local offline profile to play. Game downloads require an internet connection.
 
 ## Install and launch
 
@@ -40,13 +40,11 @@ Select a text field to edit it. With a controller, the PS4 system keyboard opens
 Some pages have extra controls. Follow the on-screen hints when searching, managing mods, or confirming an action.
 
 
-### Play without an internet connection
+## Offline accounts only (no Microsoft login)
 
-After signing in with a Microsoft account that owns Minecraft: Java Edition, **Add offline account** appears in **Accounts**. Select it, enter a player name (1–16 letters, numbers, or underscores), and accept. The new profile is selected automatically. Choose an already installed instance and press **Play**.
+Open **Accounts** and create an offline profile by entering a player name (1–16 letters, numbers, or underscores). The profile is saved locally and selected for **Play**. No Microsoft account or sign-in is needed. You can create multiple offline profiles, switch between them in **Accounts**, or remove a profile by highlighting it, pressing **Triangle**, and confirming.
 
-Keep at least one verified Microsoft account saved in the launcher. Signing out your last premium account removes offline profiles; sign in again to create them. Offline profiles have separate player identities, so worlds can give them different inventories and progress from your Microsoft profile.
-
-Offline play supports installed games and single-player worlds. Downloads and first-time setup still need internet access. Servers that verify Minecraft accounts require you to select your Microsoft account instead. To switch profiles, select one in **Accounts**; to remove an offline profile, highlight it, press **Triangle**, and confirm.
+Offline profiles work for single-player worlds and do not authenticate with online-mode servers. Game downloads and first-time setup require an internet connection, but not a Microsoft account.
 
 ## Create your first Minecraft instance
 
@@ -80,7 +78,7 @@ Use mods made for your chosen loader: a Forge mod is not automatically a NeoForg
 
 ## Play and return to the launcher
 
-Select an instance, move to its actions, and choose **Play**. Cyrene checks your account and prepares the game. The application restarts as part of launching Minecraft, so a restart at this point is expected.
+Select an instance, move to its actions, and choose **Play**. Cyrene prepares the game using the selected local offline profile. The application restarts as part of launching Minecraft, so a restart at this point is expected.
 
 After you exit Minecraft, reopen Cyrene Launcher from the PS4 home screen to select another instance or change settings.
 
@@ -133,7 +131,7 @@ Leave custom launch arguments empty unless you need a specific setting. The laun
 
 Updates use the same application identity and preserve existing settings and game data. Keep `/data/orbis-jdk` intact. Install the full launcher package to update its bundled components; you do not need to replace individual graphics libraries.
 
-Java 21 and 25 runtimes are checked for updates when needed. An installed runtime is retained if its update check fails; first-time installation still needs internet access. Microsoft sign-in and online play have their own connection requirements. Interrupted Minecraft, mod/modpack, and Java runtime downloads keep partial data. Retry the same operation to resume where the server supports it; servers without resume support start that file again. Already verified files are reused, and a checksum mismatch discards the incomplete file before another attempt.
+Java 21 and 25 runtimes are checked for updates when needed. An installed runtime is retained if its update check fails; first-time installation still needs internet access. Offline profiles cannot authenticate to online-mode servers. Interrupted Minecraft, mod/modpack, and Java runtime downloads keep partial data. Retry the same operation to resume where the server supports it; servers without resume support start that file again. Already verified files are reused, and a checksum mismatch discards the incomplete file before another attempt.
 
 ## Back up your worlds
 
@@ -153,15 +151,13 @@ The instance ID is an internal folder name, not necessarily the displayed name. 
 | `logs/` | Minecraft logs |
 | `crash-reports/` | Minecraft crash reports, when generated |
 
-Copy the whole instance folder to preserve its setup, or at least `saves/` to preserve worlds. Imported installations keep their existing game location. Account credentials are stored separately; do not include them in bug reports or shared backups.
+Copy the whole instance folder to preserve its setup, or at least `saves/` to preserve worlds. Imported installations keep their existing game location. Launcher account data is stored separately; do not include it in bug reports or shared backups.
 
 ## Troubleshooting
 
 | Problem | What to try |
 | --- | --- |
-| Sign-in code expired | Cancel and choose **Add Microsoft account** again to get a new code. |
-| Minecraft ownership check fails | Confirm you used the account that owns **Java Edition**. A Bedrock-only purchase does not satisfy the Java ownership check. |
-| Sign-in says it is not configured | Report the exact message and package version. Application registration is configured by the release maintainer; players should not need to register an Azure application. |
+| Offline profile is missing | Open **Accounts** and create or select a local offline profile. This fork does not support Microsoft sign-in. |
 | Download or runtime installation fails | Check internet access and free space, then retry. Java 21/25 must finish downloading before games needing them can launch. |
 | Minecraft crashes after adding mods | Disable the most recently added mods, check dependencies, and try an unmodified instance of the same version. |
 | A modpack will not install | Read the dialog's reason and check that it uses an offered game version and a supported loader. |
