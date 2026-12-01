@@ -1,29 +1,24 @@
-# Cyrene Launcher
+# Cyrene Launcher Offline
 
-Play Minecraft: Java Edition on your PS4. Cyrene Launcher lets you sign in with Microsoft, install Minecraft versions, create separate game instances, and browse mods and modpacks from Modrinth.
+Play Minecraft: Java Edition on your PS4. Cyrene Launcher offline fork lets you play Minecraft without Microsoft login, install Minecraft versions, create separate game instances, and browse mods and modpacks from Modrinth.
 
-**[Download Cyrene Launcher](https://github.com/CyreneLauncher/CyreneLauncher/releases/latest)** · **[Report a problem](https://github.com/CyreneLauncher/CyreneLauncher/issues)**
-
-This guide covers the current launcher. Older releases may have different menus or fewer features. Available versions and mods do not guarantee that every game or modpack will run correctly on PS4.
+**[Original Cyrene Launcher with Microsoft login](https://github.com/CyreneLauncher/CyreneLauncher)**
 
 ## What you need
 
 - A PS4 already set up to install and run homebrew `.pkg` applications.
-- Your own Microsoft account that owns **Minecraft: Java Edition**.
-- Internet access for sign-in, game installation, mods, and runtime downloads.
+- Internet access for game installation, mods, and runtime downloads.
 - Free console storage for the launcher, games, runtimes, mods, and worlds. Large modpacks need more space.
 - A controller for launcher navigation. A keyboard and mouse are useful for Minecraft; controller gameplay depends on the game's controller mod and setup.
-- A phone or computer with a browser to complete Microsoft sign-in.
 
 The package includes the launcher's Java runtime and graphics libraries. You do not need to compile anything or install Java manually. Minecraft itself is downloaded after you sign in.
 
 ## Install and launch
 
-1. Open the [Releases page](https://github.com/CyreneLauncher/CyreneLauncher/releases/latest).
-2. Download the **Cyrene Launcher `.pkg`** from the release's **Assets** section. GitHub's **Source code** archives are for developers, not installation.
-3. Transfer the package to your PS4 using your usual homebrew package-installation method, then install it with your console's package installer.
-4. Open **Cyrene Launcher** from the PS4 home screen.
-5. Sign in and create a Minecraft instance using the steps below.
+1. Download the **Cyrene Launcher `.pkg`** from the release's **Assets** section. GitHub's **Source code** archives are for developers, not installation.
+2. Transfer the package to your PS4 using your usual homebrew package-installation method, then install it with your console's package installer.
+3. Open **Cyrene Launcher** from the PS4 home screen.
+4. Set your offline name and create a Minecraft instance using the steps below.
 
 The launcher creates its settings and data folders on first launch. A fresh installation does not include a preinstalled Minecraft game.
 
@@ -44,18 +39,6 @@ Select a text field to edit it. With a controller, the PS4 system keyboard opens
 
 Some pages have extra controls. Follow the on-screen hints when searching, managing mods, or confirming an action.
 
-## Sign in to Microsoft
-
-1. Open **Accounts** and select **Add Microsoft account**.
-2. Scan the QR code with your phone, or open the Microsoft address shown on screen.
-3. Enter the displayed sign-in code. Scanning the QR opens the website; you still need to enter the code.
-4. Sign in with the account that owns Minecraft: Java Edition and complete the browser prompts.
-5. Leave the launcher dialog open while it checks your account. Your Minecraft profile appears in **Accounts** when sign-in completes.
-6. Select your account with **Cross / Enter** to use it.
-
-If the code expires, cancel and start again. **Circle / Escape** cancels sign-in. To switch accounts later, select another account on the Accounts page. To sign out, highlight the account, press **Triangle**, and confirm.
-
-You use your own account; Cyrene does not supply a Minecraft account or license. Keep saved account credentials private when copying files from the console.
 
 ### Play without an internet connection
 
